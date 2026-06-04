@@ -1,0 +1,6 @@
+{
+  "name": "Aetheria",
+  "description": "A high-end, minimalist slow-living brand landing page with editorial typography, curated slow-living stories, atmospheric visuals, and ambient soundscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom Color Theme - Geometric Balance (Warm Cream and Earthy Forest Green) */
+  --color-cream-50: #FDFCF0;
+  --color-cream-100: #F8F6E6;
+  --color-cream-200: #E9E6D5;
+  --color-cream-300: #DDD9C1;
+  --color-cream-400: #CEB59E;
+  --color-cream-500: #B79477;
+  --color-cream-600: #9E795B;
+  --color-cream-700: #7E5F45;
+  
+  --color-earth-50: #EFF2EF;
+  --color-earth-100: #D9DFD9;
+  --color-earth-200: #BDC7BD;
+  --color-earth-300: #A2B0A2;
+  --color-earth-400: #899989;
+  --color-earth-500: #718271;
+  --color-earth-600: #5A6B5A;
+  --color-earth-700: #485B48;
+  --color-earth-800: #3C4E3C;
+  --color-earth-900: #2D3A2D;
+}
+
+/* Global Smooth Transitions and Paper Texture */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-cream-50);
+  color: var(--color-earth-900);
+}
+
+::selection {
+  background-color: var(--color-earth-100);
+  color: var(--color-earth-800);
+}
+
+/* Elegant Hide Scrollbars or minimal custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-earth-300);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-earth-400);
+}
+
+/* Soft fadeIn animation for editorial flow */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Hide horizontal scrollbar track for editorial list experience while allowing drag/scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
